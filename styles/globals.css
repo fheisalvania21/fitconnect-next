@@ -17,8 +17,8 @@ body {
 }
 
 body {
-  color: color: #111827;
-  background: var(--background);
+ color: #111827;
+background: #ffffff;
   font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
